@@ -138,4 +138,4 @@ date: 2026-12-07 10:10:00 +0800
 
 试单的成本很低，信息量却很大：号能不能登、掉号速度多快、售后响应怎么样，一单全试出来了。
 
-相关阅读：[TG 账号常见问题：多少钱、怎么发货、会不会被封](/articles/telegram-chang-jian-wen-ti/)、[新号和老号怎么选](/articles/xin-hao-lao-hao-zen-me-xuan/)、[接码号是什么？TG 接码号怎么用](/articles/jie-ma-hao-shi-shen-me/)。
+相关阅读：[TG 账号常见问题：多少钱、怎么发货、会不会被封](/articles/2026-11-03-telegram-chang-jian-wen-ti/)、[新号和老号怎么选](/articles/2026-11-06-xin-hao-lao-hao-zen-me-xuan/)、[接码号是什么？TG 接码号怎么用](/articles/2026-11-05-jie-ma-hao-shi-shen-me/)。

@@ -126,4 +126,4 @@ Telegram 支持换绑手机号，但有一个绕不过去的前提：**旧号码
 
 三处都对上了，这个号才算真正落到你手上。
 
-相关阅读：[Telegram 登录后必做的 3 步设置](/articles/deng-lu-hou-bi-zuo-3-bu/)、[接码号是什么？TG 接码号怎么用](/articles/jie-ma-hao-shi-shen-me/)、[新号和老号怎么选](/articles/xin-hao-lao-hao-zen-me-xuan/)。
+相关阅读：[Telegram 登录后必做的 3 步设置](/articles/2026-11-04-deng-lu-hou-bi-zuo-3-bu/)、[接码号是什么？TG 接码号怎么用](/articles/2026-11-05-jie-ma-hao-shi-shen-me/)、[新号和老号怎么选](/articles/2026-11-06-xin-hao-lao-hao-zen-me-xuan/)。

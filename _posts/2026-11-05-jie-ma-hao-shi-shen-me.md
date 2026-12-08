@@ -35,6 +35,8 @@ Telegram 注册/登录需要手机号收验证码。用自己真实的 +86 号�
 
 ![接码号是什么？TG 接码号怎么用 · 要点速览](/assets/images/jie-ma-hao-shi-shen-me-points.webp)
 
+![接码号怎么拿来用](/assets/images/2026-11-05-jie-ma-hao-shi-shen-me-steps.webp)
+
 ## 使用要点
 
 - 接码链接本质是**一次性**的，别当成长期短信接收器
@@ -50,3 +52,6 @@ Telegram 注册/登录需要手机号收验证码。用自己真实的 +86 号�
 </div>
 
 另一个常见误解是「接码链接 180 天 = 能一直收短信」。实际上这个链接只服务于首次登录，本质是一次性的。
+
+![接码号三个坑](/assets/images/2026-11-05-jie-ma-hao-shi-shen-me-warn.webp)
+

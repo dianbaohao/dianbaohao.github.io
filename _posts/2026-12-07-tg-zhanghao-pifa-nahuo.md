@@ -60,6 +60,8 @@ image: /assets/images/tg-zhanghao-pifa-nahuo-cover.webp
 
 ![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 要点速览](/assets/images/tg-zhanghao-pifa-nahuo-points.webp)
 
+![批发拿货五步走](/assets/images/2026-12-07-tg-zhanghao-pifa-nahuo-steps.webp)
+
 ## 第三步：让批次分散开
 
 这是批发最容易被忽略、也最容易吃亏的一点。
@@ -124,6 +126,8 @@ image: /assets/images/tg-zhanghao-pifa-nahuo-cover.webp
 再看档位分布。如果八成都用低价新号，那一百七十个里约一百三十六个走美国 ¥1.59 或阿根廷 ¥2.13 这类档位，剩下三十四个走老号或者号段更分散的混合档。
 
 最后看补货频率。新号建议一周补一次，别一次备三个月的量。价格虽然稳定，但号段会轮换，压太久的老批次反而更容易出问题。老号可以一个月补一次，库存周期长，不急。
+
+![首批拿多少合适](/assets/images/2026-12-07-tg-zhanghao-pifa-nahuo-table.webp)
 
 ## 几个常见误区
 

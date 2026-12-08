@@ -24,6 +24,8 @@ image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 
 ![Telegram 账号常见问题：多少钱、怎么发货、会不会被封 · 封面图](/assets/images/telegram-chang-jian-wen-ti-cover.webp)
 
+![买号前三问：价格、发货、封号](/assets/images/2026-11-03-telegram-chang-jian-wen-ti-faq.webp)
+
 ## 接码链接 180 天，能一直收短信吗
 
 不能。这个链接只是为了让首次登录方便，本质上是一次性的。设 180 天有效期是为了给你留足时间，不是让你当长期短信接收器用。
@@ -41,6 +43,8 @@ image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 ## 买的号能改密码、绑自己的手机吗
 
 可以。登录后就能改两步验证密码，能改邮箱的号也可以绑自己的邮箱；手机端登录后 24 小时内绑定自己的号码更稳。
+
+![买来的号能改什么](/assets/images/2026-11-03-telegram-chang-jian-wen-ti-table.webp)
 
 ## 账号是虚拟商品，能退吗
 

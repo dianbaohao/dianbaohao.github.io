@@ -5,7 +5,11 @@ description: 买来的 Telegram 账号能不能换成自己的手机号？换绑
 category: 使用教程
 tags: [使用教程, 换绑, 手机号]
 date: 2026-12-07 09:30:00 +0800
+image: /assets/images/tg-zhanghao-huanbang-shoujihao-cover.webp
 ---
+
+
+![TG 账号换绑手机号：什么时候能换、怎么操作、为什么总失败 · 封面图](/assets/images/tg-zhanghao-huanbang-shoujihao-cover.webp)
 
 ## 先说结论
 
@@ -13,7 +17,9 @@ Telegram 支持换绑手机号，但有一个绕不过去的前提：**旧号码
 
 能换的场景：接码链接还能打开、还能收到短信。不能换的场景：链接过期、号码已被回收、供应商已经二次销售。
 
-## 换绑前先做这三项检查
+![TG 账号换绑手机号：什么时候能换、怎么操作、为什么总失败 · 要点速览](/assets/images/tg-zhanghao-huanbang-shoujihao-points.webp)
+
+换绑前先做这三项检查
 
 动手之前，先花两分钟确认三件事，能省掉大部分白折腾。
 

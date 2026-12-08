@@ -5,7 +5,11 @@ description: 一次拿几十上百个 Telegram 账号，档位怎么配、价格
 category: 账号选购
 tags: [账号选购, 批发, 采购]
 date: 2026-12-07 10:10:00 +0800
+image: /assets/images/tg-zhanghao-pifa-nahuo-cover.webp
 ---
+
+
+![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 封面图](/assets/images/tg-zhanghao-pifa-nahuo-cover.webp)
 
 ## 批发和零售是两个逻辑
 
@@ -13,7 +17,9 @@ date: 2026-12-07 10:10:00 +0800
 
 零售就买一个，号封了就换一个，影响有限。批发一次拿几十上百个，如果其中一半到手就打不开、或者号段集中在同一批次出问题的，整批的可用率就崩了。所以批发真正要盯的三件事：**档位结构、批次分散度、售后边界**。
 
-## 第一步：把档位结构想清楚
+![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 要点速览](/assets/images/tg-zhanghao-pifa-nahuo-points.webp)
+
+第一步：把档位结构想清楚
 
 现在在售的 TG 账号分两大类。
 

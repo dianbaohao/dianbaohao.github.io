@@ -5,7 +5,11 @@ description: 接码号（TGAPI）是提供虚拟手机号用于 Telegram 注册/
 category: 使用教程
 tags: [接码号, TGAPI, 使用教程]
 date: 2026-11-05 09:30:00 +0800
+image: /assets/images/jie-ma-hao-shi-shen-me-cover.webp
 ---
+
+
+![接码号是什么？TG 接码号怎么用 · 封面图](/assets/images/jie-ma-hao-shi-shen-me-cover.webp)
 
 ## 接码号是什么
 
@@ -14,7 +18,9 @@ date: 2026-11-05 09:30:00 +0800
 - **手机号** = 账号本身（Telegram 登录时填这个号码）
 - **接码链接** = 登录时获取验证码的入口（180 天有效，质保首次登录）
 
-## 为什么会有接码号
+![接码号是什么？TG 接码号怎么用 · 要点速览](/assets/images/jie-ma-hao-shi-shen-me-points.webp)
+
+为什么会有接码号
 
 Telegram 注册/登录需要手机号收验证码。用自己真实的 +86 号注册会有两个问题：
 

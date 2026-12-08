@@ -8,9 +8,6 @@ date: 2026-11-03 09:30:00 +0800
 image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 ---
 
-
-![Telegram 账号常见问题：多少钱、怎么发货、会不会被封 · 封面图](/assets/images/telegram-chang-jian-wen-ti-cover.webp)
-
 ## TG 账号多少钱一个
 
 按型号分档：
@@ -21,15 +18,17 @@ image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 
 批发量大可谈阶梯价，具体以商城页面报价为准。
 
-![Telegram 账号常见问题：多少钱、怎么发货、会不会被封 · 要点速览](/assets/images/telegram-chang-jian-wen-ti-points.webp)
-
 是自动发货吗？要等多久
 
 是自动发货。付款完成后系统直接发出手机号和接码网址，不用等人工审核。如果长时间没收到，先看商城的订单详情页。
 
+![Telegram 账号常见问题：多少钱、怎么发货、会不会被封 · 封面图](/assets/images/telegram-chang-jian-wen-ti-cover.webp)
+
 ## 接码链接 180 天，能一直收短信吗
 
 不能。这个链接只是为了让首次登录方便，本质上是一次性的。设 180 天有效期是为了给你留足时间，不是让你当长期短信接收器用。
+
+![Telegram 账号常见问题：多少钱、怎么发货、会不会被封 · 要点速览](/assets/images/telegram-chang-jian-wen-ti-points.webp)
 
 ## 登录后提示要绑邮箱或付费验证怎么办
 

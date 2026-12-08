@@ -8,16 +8,11 @@ date: 2026-12-07 09:30:00 +0800
 image: /assets/images/tg-zhanghao-huanbang-shoujihao-cover.webp
 ---
 
-
-![TG 账号换绑手机号：什么时候能换、怎么操作、为什么总失败 · 封面图](/assets/images/tg-zhanghao-huanbang-shoujihao-cover.webp)
-
 ## 先说结论
 
 Telegram 支持换绑手机号，但有一个绕不过去的前提：**旧号码必须能收到验证码**。买来的接码号，旧号在供应商手里，你能用的只有那条接码链接。所以换绑这件事，本质上是和接码链接的有效期赛跑。
 
 能换的场景：接码链接还能打开、还能收到短信。不能换的场景：链接过期、号码已被回收、供应商已经二次销售。
-
-![TG 账号换绑手机号：什么时候能换、怎么操作、为什么总失败 · 要点速览](/assets/images/tg-zhanghao-huanbang-shoujihao-points.webp)
 
 换绑前先做这三项检查
 
@@ -31,6 +26,8 @@ Telegram 支持换绑手机号，但有一个绕不过去的前提：**旧号码
 
 这三项都过了再操作，成功率会高很多。
 
+![TG 账号换绑手机号：什么时候能换、怎么操作、为什么总失败 · 封面图](/assets/images/tg-zhanghao-huanbang-shoujihao-cover.webp)
+
 ## 换绑入口在哪
 
 手机端和桌面端的路径一致：
@@ -40,6 +37,8 @@ Telegram 支持换绑手机号，但有一个绕不过去的前提：**旧号码
 点进去之后会让你填新号码，然后往**旧号码**发一条验证码。注意顺序，是先验证旧号，再验证新号，两步都过才算换绑成功。
 
 桌面版在「设置 → 高级 → 更改号码」，界面文字可能略有差异，逻辑一样。
+
+![TG 账号换绑手机号：什么时候能换、怎么操作、为什么总失败 · 要点速览](/assets/images/tg-zhanghao-huanbang-shoujihao-points.webp)
 
 ## 完整操作步骤
 

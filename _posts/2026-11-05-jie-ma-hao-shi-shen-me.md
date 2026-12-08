@@ -8,17 +8,12 @@ date: 2026-11-05 09:30:00 +0800
 image: /assets/images/jie-ma-hao-shi-shen-me-cover.webp
 ---
 
-
-![接码号是什么？TG 接码号怎么用 · 封面图](/assets/images/jie-ma-hao-shi-shen-me-cover.webp)
-
 ## 接码号是什么
 
 接码号，商品里通常标成 **TGAPI / TG API**，是「提供虚拟手机号 + 验证码获取网址」的一类 Telegram 账号。你买到的不是已经登录好的成品号，而是一套「手机号 + 接码链接」：
 
 - **手机号** = 账号本身（Telegram 登录时填这个号码）
 - **接码链接** = 登录时获取验证码的入口（180 天有效，质保首次登录）
-
-![接码号是什么？TG 接码号怎么用 · 要点速览](/assets/images/jie-ma-hao-shi-shen-me-points.webp)
 
 为什么会有接码号
 
@@ -29,12 +24,16 @@ Telegram 注册/登录需要手机号收验证码。用自己真实的 +86 号�
 
 接码号把「接收验证码」这件事外包给专业供应商，你只需要一个能用的号。这就是它存在的原因。
 
+![接码号是什么？TG 接码号怎么用 · 封面图](/assets/images/jie-ma-hao-shi-shen-me-cover.webp)
+
 ## 拿号流程
 
 1. **选档位**：混合国家双向号（¥3.04 起）适合走量；固定国家号适合需要特定地区的场景
 2. **商城下单**：付款后自动发货，系统直接发出手机号 + 接码网址
 3. **首次登录**：用手机号 + 接码网址获取的验证码登录 Telegram
 4. **立刻设置**：改两步验证密码、能改邮箱就改、24 小时后踢陌生设备
+
+![接码号是什么？TG 接码号怎么用 · 要点速览](/assets/images/jie-ma-hao-shi-shen-me-points.webp)
 
 ## 使用要点
 

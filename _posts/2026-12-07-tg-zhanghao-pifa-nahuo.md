@@ -8,16 +8,11 @@ date: 2026-12-07 10:10:00 +0800
 image: /assets/images/tg-zhanghao-pifa-nahuo-cover.webp
 ---
 
-
-![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 封面图](/assets/images/tg-zhanghao-pifa-nahuo-cover.webp)
-
 ## 批发和零售是两个逻辑
 
 零售买号看的是「这个号好不好用」，批发看的是「这批号能不能稳定交付」。评价标准不一样。
 
 零售就买一个，号封了就换一个，影响有限。批发一次拿几十上百个，如果其中一半到手就打不开、或者号段集中在同一批次出问题的，整批的可用率就崩了。所以批发真正要盯的三件事：**档位结构、批次分散度、售后边界**。
-
-![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 要点速览](/assets/images/tg-zhanghao-pifa-nahuo-points.webp)
 
 第一步：把档位结构想清楚
 
@@ -49,6 +44,8 @@ image: /assets/images/tg-zhanghao-pifa-nahuo-cover.webp
 
 **两种都要**：常见做法是新号打底、老号托底，新号占八成负责跑量，老号占两成负责承接需要稳定性的业务。
 
+![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 封面图](/assets/images/tg-zhanghao-pifa-nahuo-cover.webp)
+
 ## 第二步：算清单号成本
 
 别只看页面标价，把隐性成本摊进去。
@@ -60,6 +57,8 @@ image: /assets/images/tg-zhanghao-pifa-nahuo-cover.webp
 **风控损耗。** 同一个 IP 同一时间登录太多新号，会有一批直接提示异常。这部分损耗集中在低价新号上，比例越高说明档位或来源越集中。
 
 拿 ¥1.59 的美国档举例，账面 100 个号是 ¥159，算上 20% 损耗和风控，实际能稳定用的大概八十个出头，单号摊下来接近 ¥2。这个数才是你真正该拿来做决策的。
+
+![TG 账号批发拿货：怎么配档、怎么混批、复购和售后怎么定 · 要点速览](/assets/images/tg-zhanghao-pifa-nahuo-points.webp)
 
 ## 第三步：让批次分散开
 

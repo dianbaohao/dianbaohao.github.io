@@ -8,14 +8,9 @@ date: 2026-11-04 09:30:00 +0800
 image: /assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp
 ---
 
-
-![Telegram 登录后必做的 3 步设置，防止账号被回收 · 封面图](/assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp)
-
 ## 为什么必须马上设置
 
 Telegram 账号登录后，原持有者（或供应商）理论上仍有可能通过验证渠道找回。**两步验证密码**是保护账号的第一道闸门——不设置的话，别人拿你的号只需要一个验证码。
-
-![Telegram 登录后必做的 3 步设置，防止账号被回收 · 要点速览](/assets/images/deng-lu-hou-bi-zuo-3-bu-points.webp)
 
 第一步：改两步验证密码
 
@@ -24,12 +19,16 @@ Telegram 账号登录后，原持有者（或供应商）理论上仍有可能�
 - 不设 = 原持有者随时可能拿回账号
 - 设了 = 即使有人拿到登录验证码，也过不了这一步
 
+![Telegram 登录后必做的 3 步设置，防止账号被回收 · 封面图](/assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp)
+
 ## 第二步：绑定自己的邮箱
 
 能改邮箱的号，尽量改成自己的。QQ 邮箱也能绑 Telegram。
 
 - 绑了自己的邮箱 = 以后找回账号有凭据
 - 不绑 = 账号找回只能靠手机号，而手机号在供应商手里
+
+![Telegram 登录后必做的 3 步设置，防止账号被回收 · 要点速览](/assets/images/deng-lu-hou-bi-zuo-3-bu-points.webp)
 
 ## 第三步：24 小时后踢掉陌生设备
 

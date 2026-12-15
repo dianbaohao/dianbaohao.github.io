@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Telegram x 是什么？官方版与测试版的深度区别
-date: 2026-12-15 20:09:52 +0800
+date: 2026-12-15 08:00:00 +0800
 category: 使用教程
 tags: [Telegram x 是什么？官方版与测试版的深度区别]
 description: 在很多 Telegram 用户的讨论中，经常会听到“Telegram x”这个词。对于新接触电报的用户来说，可能会感到困惑：这到底是一个独立的应用程序，还是某个插件，亦或是某种非官方的修改？实际上，Telegram X 有着非常独特的背景，它与我们日常使用的 Telegram 客
